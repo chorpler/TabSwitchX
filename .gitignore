@@ -25,3 +25,9 @@ gradle-app.setting
 
 # Windows files
 Thumbs.db
+
+# IDE specific files
+.vscode/
+.idea/
+.history/
+
